@@ -1,0 +1,17 @@
+services:
+  web:
+    # Build the image from the Dockerfile in the current directory
+    build: .
+    # Forward the exposed port 5000 to the host's port 5000
+    ports:
+      - "5500:5000"
+    # Define the volumes
+    volumes:
+      # Mount the project directory into the container at /app
+      - .:/app
+      # Mount an anonymous volume over the .venv folder to hide the host's
+      - /app/.venv
+      # Mount an anonymous volume over the __pycache__ folder to hide the host's
+      - /app/__pycache__
+    # Run the flask command. Debug mode is set with .flaskenv. It can optionally be set here.
+    # command: flask run --host=0.0.0.0 --debug

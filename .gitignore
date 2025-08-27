@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[ocd]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+.uv/
+.uv.lock
+
+# macOS
+.DS_Store
+
+# Flask environment (consider using a safe template instead)
+.flaskenv
+
+# pyenv local version (optional)
+.python-version
+
+# IDE / editor
+.vscode/
+.idea/
